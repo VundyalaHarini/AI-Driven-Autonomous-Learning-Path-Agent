@@ -1,0 +1,45 @@
+# AI-Driven Autonomous Learning Path Agent
+# Combined requirements for both backend and frontend
+# Version: 2.0.0
+
+# ========== Backend Dependencies ==========
+# Web Framework
+fastapi>=0.104.0,<0.105.0          # Modern web framework for building APIs
+uvicorn[standard]>=0.24.0,<0.25.0  # ASGI server for FastAPI
+
+# Database
+sqlalchemy>=2.0.0,<2.1.0           # SQL ORM for database operations
+
+# AI/ML
+google-generativeai>=0.3.0,<0.4.0  # Google Gemini AI integration
+
+# ========== Frontend Dependencies ==========
+# Web Interface
+streamlit>=1.28.0,<1.29.0           # Interactive web application framework
+
+# Voice Processing
+speechrecognition>=3.10.0,<3.11.0  # Convert speech to text
+gtts>=2.3.0,<2.4.0                  # Google Text-to-Speech
+pyaudio>=0.2.13,<0.3.0              # Microphone access (required for speechrecognition)
+
+# API Communication
+requests>=2.31.0,<2.32.0            # HTTP client for API calls
+
+# ========== Shared Utilities ==========
+# Request Handling
+python-multipart>=0.0.6,<0.0.7     # Form data parsing
+pydantic>=2.4.0,<2.5.0              # Data validation
+
+# Development & Debugging
+python-dotenv>=1.0.0,<1.1.0         # Environment variable management
+
+# ========== Platform Specific Notes ==========
+# For Windows users with PyAudio issues, install using:
+# pip install pipwin
+# pipwin install pyaudio
+#
+# For Linux users:
+# sudo apt-get install portaudio19-dev python3-pyaudio
+#
+# For macOS users:
+# brew install portaudio
